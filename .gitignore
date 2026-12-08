@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Generated build files
+build/
+
+# Logs
+*.log
+*.original
+
+# Runtime upload/download temporary files
+web_dashboard/temp_uploads/
+
+# IDE files
+.vscode/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db

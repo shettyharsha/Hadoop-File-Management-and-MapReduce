@@ -1,0 +1,9 @@
+Hello Hadoop
+Welcome to Hadoop File Management and MapReduce Implementation
+Hadoop is an open source framework for distributed storage and distributed processing
+HDFS is Hadoop Distributed File System
+HDFS stores large files across multiple machines
+MapReduce processes large datasets in parallel using a distributed algorithm
+Word Count is the classic Hello World program of Hadoop MapReduce
+Hello Big Data
+Hadoop MapReduce Hadoop HDFS
